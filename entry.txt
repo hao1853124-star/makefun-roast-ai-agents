@@ -1,0 +1,1 @@
+Give it one task and it spawns five sub-agents, a status page, and a meeting to discuss the status page.
